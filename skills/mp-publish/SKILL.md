@@ -47,10 +47,15 @@ claude --chrome -p "<the steps below, with the exact values>" --allowedTools "Re
   skips permissions.
 - **Still nothing:** tell the seller to start Claude with `claude --chrome`, and stop.
 
-## 3. Don't post it twice
+## 3. Right account, and not twice
+
+The create page shows the seller's name next to "Listing to Marketplace". If the seller named an
+account and that isn't it, run /mp-switch first. If they didn't, use the active one and say which it
+was.
 
 Open `https://www.facebook.com/marketplace/you/selling`. If the same item is already live, stop
-and say so. If a past run was cut off, check here before trying again.
+and say so. Already up on another of their accounts? Only post it again if they asked for that. If
+a past run was cut off, check here before trying again.
 
 ## 4. Fill in the form
 

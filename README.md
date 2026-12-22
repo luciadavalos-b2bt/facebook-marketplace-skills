@@ -1,10 +1,12 @@
 # Facebook Marketplace Skills
 
-**Connect Claude to Facebook Marketplace, and it sells your stuff for you.** Fourteen free Claude
+**Connect Claude to Facebook Marketplace, and it sells your stuff for you.** Fifteen free Claude
 skills, each doing a different job:
 
 - **The publisher:** puts the listing live. It fills in Facebook's real form in your own
   Chrome, photos and video included, checks every field, presses Publish and hands you the link.
+- **The account switcher:** moves Chrome to the right one of your Facebook accounts and proves it
+  before anything is posted or answered.
 - **The listing writer:** your whole listing from your photos: the title buyers search for, the
   condition and an honest description.
 - **The price checker:** what that exact thing actually sold for recently, and what it's listed
@@ -22,8 +24,8 @@ Plus a pickup scheduler, the best time to post, a relister, a cross-poster for e
 Craigslist, a bundle builder, a flip finder and a sales tracker.
 
 Free, MIT. No signup, no API key. **It only publishes the item you tell it to, at the price
-you set, and the negotiator only replies inside your rules.** The photo studio uses your own Higgsfield credits and asks
-before spending any.
+you set, and the negotiator only replies inside your rules.** The photo studio uses your own
+Higgsfield credits and asks before spending any.
 
 ## Install in 30 seconds
 
@@ -44,15 +46,15 @@ be **Code**: pasting the link into a normal chat doesn't install anything.
 
 ### What "install this skill" does
 
-It puts the 14 skill folders in `~/.claude/skills/`, where Claude Code finds your skills in every
+It puts the 15 skill folders in `~/.claude/skills/`, where Claude Code finds your skills in every
 session. On a Mac, Linux, or Windows with Git Bash, that's one command, and it doesn't need Git:
 
 ```bash
 mkdir -p ~/.claude/skills && cd ~/.claude/skills && curl -fsSL https://github.com/kevinbadi/facebook-marketplace-skills/archive/refs/heads/main.tar.gz | tar -xz && cp -R facebook-marketplace-skills-main/skills/mp-* facebook-marketplace-skills-main/skills/negotiator . && rm -rf facebook-marketplace-skills-main && ls -d mp-* negotiator
 ```
 
-It downloads this repo, copies the 14 skill folders across, deletes the download and lists what's
-installed: the thirteen `mp-` skills and `negotiator`. To check the tools work:
+It downloads this repo, copies the 15 skill folders across, deletes the download and lists what's
+installed: the fourteen `mp-` skills and `negotiator`. To check the tools work:
 
 ```bash
 python3 -I ~/.claude/skills/negotiator/market.py flip --item "Aeron chair" --buy 150 --sold 420 455 390 510
@@ -72,10 +74,10 @@ After installing:
   relister, the cross-poster and the flip finder.
 - **To update**, run the same command again. Your own files in `~/.claude/marketplace/` are left
   alone.
-- **Already have the original 13 skills?** Run the same command. It adds the publisher and updates
-  the listing writer to hand over to it.
+- **Already have the original 13 skills?** Run the same command. It adds the publisher and the
+  account switcher, and updates the listing writer to hand over to them.
 - **To remove it all**, run
-  `rm -rf ~/.claude/skills/{negotiator,mp-publish,mp-list,mp-price,mp-photos,mp-available,mp-scan,mp-pickup,mp-timing,mp-relist,mp-crosspost,mp-bundle,mp-flip,mp-sales} ~/.claude/marketplace`
+  `rm -rf ~/.claude/skills/{negotiator,mp-publish,mp-switch,mp-list,mp-price,mp-photos,mp-available,mp-scan,mp-pickup,mp-timing,mp-relist,mp-crosspost,mp-bundle,mp-flip,mp-sales} ~/.claude/marketplace`
   (the last folder holds your rules, prices, listings and sales: leave it off to keep them).
 
 ### Other ways to install
@@ -151,12 +153,13 @@ Gemini instead.
 
 See it work first: [a sample negotiator run](examples/negotiator-sample.md) on made-up buyers.
 
-## The 14 skills
+## The 15 skills
 
 | Command | What it does |
 | --- | --- |
 | `/mp-list` | **Listing writer.** The whole listing from your photos: the title buyers search for, category, condition, an honest description and the photo order. "Sell this" runs the price and timing too, and offers a studio photo. |
 | `/mp-publish` | **Publisher.** Puts the listing live on Marketplace: fills in the form in your Chrome with your photos, video, title, price, category, condition and description, checks every field, presses Publish once, then confirms it and saves the link. |
+| `/mp-switch` | **Account switcher.** Moves Chrome from one of your Facebook accounts to another, checks the name and that Marketplace opens, then hands over. You sign in; it never types a password. |
 | `/mp-price` | **Price checker.** What that exact thing sold for recently (eBay sold listings, plus Mercari) and what it's listed for near you on Marketplace, read in your Chrome. Gives a list price and a private lowest price. |
 | `/mp-photos` | **Photo studio.** Professional product photos from your own photos with Higgsfield: clean background, better light, square crop. The item stays exactly as it is, scratches and all, and your real photos stay in the listing. |
 | `/mp-available` | **"Is this still available?"** Answers every one with your price, your pickup times and where. |
@@ -186,6 +189,17 @@ See it work first: [a sample negotiator run](examples/negotiator-sample.md) on m
 A listing takes several minutes to go up, because it works through the page like a person would.
 Tried on a real listing in December 2026. Facebook changes its pages, so if a button has moved,
 open an issue.
+
+## More than one Facebook account
+
+Marketplace only opens on a Facebook account's main profile. Pages and additional profiles are
+blocked, so `/mp-switch` uses Facebook's **Switch accounts** menu instead. Sign in to each account in
+Chrome yourself once and save the login. If Facebook asks for a password, it stops and hands over to
+you, because it never types one.
+
+It's for accounts that are really yours, or that belong to someone who asked you to handle their
+listing. Facebook allows one personal account per person and can remove extras, so using two of your
+own is your risk. It won't make up sellers or list an item in a city it isn't in.
 
 ## How the negotiator works
 
