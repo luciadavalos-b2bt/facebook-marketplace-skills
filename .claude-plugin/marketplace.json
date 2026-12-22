@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "facebook-marketplace-skills",
+  "description": "14 free Claude skills that sell your stuff on Facebook Marketplace, including one that publishes the listing",
+  "owner": {
+    "name": "kevinbadi",
+    "url": "https://github.com/kevinbadi"
+  },
+  "plugins": [
+    {
+      "name": "facebook-marketplace",
+      "description": "14 Claude skills for selling on Facebook Marketplace: listings from your photos, published for you in your own Chrome, prices from real sold listings, product photos with Higgsfield, answers to every \"is this still available?\", a house scanner, and the negotiator, which counters lowball offers, holds out for your price and sets up the pickup. Plus pickups, timing, price drops, cross-posting, bundles, flips and sales.",
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/kevinbadi/facebook-marketplace-skills"
+    }
+  ]
+}
