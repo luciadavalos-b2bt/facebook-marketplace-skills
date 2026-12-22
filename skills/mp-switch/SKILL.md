@@ -32,9 +32,10 @@ so and stop here.
 ## 2. Before you switch
 
 - Finish or stop anything half done on the current account: an unsaved listing form is lost.
-- The seller must have logged in to the other account in this Chrome before and saved the login. If
-  they haven't, say it first: **switching logs the current account out**, and Facebook will ask for
-  a password that only they can type.
+- Tell the seller first: **switching logs the current account out**, and Facebook will probably ask
+  for the other account's password, which only they can type. When this was tried in December 2026 it
+  asked in both directions, even with both accounts saved in Chrome. Get their OK, and be sure
+  they're at the computer, before you click.
 - Never switch while another skill or a `/loop` is using the browser.
 
 ## 3. Switch
@@ -42,10 +43,18 @@ so and stop here.
 1. Click the account picture at the top right, then **See all profiles** if it's shown, then
    **Switch accounts**.
 2. Read the names. Click the one the seller asked for, once. No clear match? Pick none, list the
-   names and ask.
+   names and ask. If Facebook lands on its login page with the saved accounts on it, click the same
+   name there once.
 3. **A password, code or "are you human" check:** type nothing. Tell the seller what's on the screen,
    that they need to sign in themselves (and tick the box to save the login), and that Chrome may be
    logged out until they do. Take no screenshots and click nothing until they say they're in.
+
+### Switching often? Use two Chrome profiles
+
+A separate Chrome profile for each account keeps both signed in, so nothing gets logged out. In
+Chrome: picture at the top right, then **Add Chrome profile**. The seller signs in to Facebook and
+to Claude in Chrome in each one. Then ask which profile to use, and still do step 4. This setup is a
+suggestion that hasn't been tried with these skills yet: say so.
 
 ## 4. Prove it
 

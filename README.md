@@ -193,9 +193,10 @@ open an issue.
 ## More than one Facebook account
 
 Marketplace only opens on a Facebook account's main profile. Pages and additional profiles are
-blocked, so `/mp-switch` uses Facebook's **Switch accounts** menu instead. Sign in to each account in
-Chrome yourself once and save the login. If Facebook asks for a password, it stops and hands over to
-you, because it never types one.
+blocked, so `/mp-switch` uses Facebook's **Switch accounts** menu instead. Expect
+to type the password yourself: when we tried it, Facebook logged out the first account and asked for
+the other one's password both ways. The skill never types one, so it stops, waits for you to sign in,
+then checks it's on the right account. A separate Chrome profile for each account should avoid that.
 
 It's for accounts that are really yours, or that belong to someone who asked you to handle their
 listing. Facebook allows one personal account per person and can remove extras, so using two of your
