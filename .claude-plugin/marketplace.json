@@ -1,18 +1,18 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
-  "name": "facebook-marketplace-skills",
-  "description": "15 free Claude skills that sell your stuff on Facebook Marketplace, including one that publishes the listing",
+  "name": "marketplace-hogar-ecuador",
+  "description": "Skills en español para vender artículos de hogar en Facebook Marketplace Ecuador. Preparan anuncios, fotos y respuestas; no publican ni envían.",
   "owner": {
-    "name": "kevinbadi",
-    "url": "https://github.com/kevinbadi"
+    "name": "b2businessteam",
+    "url": "https://github.com/b2businessteam"
   },
   "plugins": [
     {
-      "name": "facebook-marketplace",
-      "description": "15 Claude skills for selling on Facebook Marketplace: listings from your photos, published for you in your own Chrome, prices from real sold listings, product photos with Higgsfield, answers to every \"is this still available?\", a house scanner, and the negotiator, which counters lowball offers, holds out for your price and sets up the pickup. Plus pickups, timing, price drops, cross-posting, bundles, flips and sales.",
+      "name": "marketplace-hogar-ecuador",
+      "description": "Skills en español para vender artículos de hogar en Facebook Marketplace Ecuador. Preparan anuncios, fotos y respuestas; no publican ni envían.",
       "source": "./",
       "category": "productivity",
-      "homepage": "https://github.com/kevinbadi/facebook-marketplace-skills"
+      "homepage": "https://github.com/b2businessteam/facebook-marketplace-skills"
     }
   ]
 }
