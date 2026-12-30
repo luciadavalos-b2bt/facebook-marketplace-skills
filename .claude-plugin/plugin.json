@@ -3,11 +3,11 @@
   "description": "Skills en español para vender artículos de hogar en Facebook Marketplace Ecuador. Preparan anuncios, fotos y respuestas; no publican ni envían.",
   "version": "3.0.0",
   "author": {
-    "name": "b2businessteam",
-    "url": "https://github.com/b2businessteam"
+    "name": "luciadavalos-b2bt",
+    "url": "https://github.com/luciadavalos-b2bt"
   },
-  "homepage": "https://github.com/b2businessteam/facebook-marketplace-skills",
-  "repository": "https://github.com/b2businessteam/facebook-marketplace-skills",
+  "homepage": "https://github.com/luciadavalos-b2bt/facebook-marketplace-skills",
+  "repository": "https://github.com/luciadavalos-b2bt/facebook-marketplace-skills",
   "license": "MIT",
   "keywords": [
     "facebook marketplace",

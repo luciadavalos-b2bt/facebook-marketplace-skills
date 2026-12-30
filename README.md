@@ -15,6 +15,17 @@ La entrega es en un lugar público del sector Pinar Bajo, Quito.
 
 Este fork reemplaza las 15 skills originales, incluidas las que publicaban y respondían solas. Siguen en el historial de Git.
 
+## Instalar
+
+En Claude Code:
+
+```
+/plugin marketplace add luciadavalos-b2bt/facebook-marketplace-skills
+/plugin install marketplace-hogar-ecuador@marketplace-hogar-ecuador
+```
+
+Luego abre un chat nuevo, adjunta fotos de un artículo y escribe: "Quiero vender esto en Marketplace".
+
 ## Licencia
 
 MIT. Se conservan los avisos de copyright originales en [LICENSE](LICENSE). Sin relación con Meta ni con OpenAI.
